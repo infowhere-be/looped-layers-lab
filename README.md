@@ -59,8 +59,10 @@ The run writes `run-diary.md` (the narration) and `results.json` (the numbers) t
 
 ## Measured results (2026-12-05, Google Colab, T4)
 
-Accuracy on test questions. These runs were made with the original, non-English edition of the notebook; this English
-edition keeps the same logic, hyperparameters, seeds, names and prompts.
+Accuracy on test questions. Both runs were first made with the original, non-English edition of the notebook; this English
+edition keeps the same logic, hyperparameters, seeds, names and prompts. **The quick run was repeated with this English
+edition, loaded from this repository into Colab (T4), on 2026-12-05, and gave the same five numbers.** The larger run
+has not been repeated with the English edition.
 
 | Run | A | B | C | C1 | D |
 |---|---|---|---|---|---|
